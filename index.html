@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="База инструкций для пультов управления автономными отопителями, кондиционерами и другим оборудованием.">
+  <meta name="theme-color" content="#0b1220">
+  <title>База инструкций — пульты управления</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">⌘</span>
+        <span>ПУЛЬТ<span class="accent">ИНСТРУКЦИИ</span></span>
+      </a>
+      <nav>
+        <a href="#catalog">Каталог</a>
+        <a href="#categories">Категории</a>
+        <a href="#about">О проекте</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow">БЕСПЛАТНАЯ БАЗА ИНСТРУКЦИЙ</div>
+          <h1>Инструкции для<br><span>пультов управления</span></h1>
+          <p>Находите руководство по модели, артикулу или производителю. Просмотр и скачивание PDF в одном месте.</p>
+          <div class="search-wrap">
+            <span class="search-icon">⌕</span>
+            <input id="searchInput" type="search" placeholder="Например: Webasto 1533, Airtronic, 22.1000..." autocomplete="off">
+            <button id="clearSearch" class="clear-btn" type="button" aria-label="Очистить">×</button>
+          </div>
+          <div class="quick-tags" id="quickTags"></div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-top">
+            <span class="status-dot"></span>
+            <span>КАТАЛОГ ОНЛАЙН</span>
+          </div>
+          <div class="hero-number" id="totalCount">0</div>
+          <div class="hero-label">инструкций в базе</div>
+          <div class="hero-lines">
+            <div><span>PDF</span><b>Просмотр</b></div>
+            <div><span>Поиск</span><b>Модель / артикул</b></div>
+            <div><span>Доступ</span><b>24 / 7</b></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalog" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">КАТАЛОГ</div>
+            <h2>Все инструкции</h2>
+          </div>
+          <div class="controls">
+            <select id="brandFilter">
+              <option value="">Все производители</option>
+            </select>
+            <select id="categoryFilter">
+              <option value="">Все категории</option>
+            </select>
+          </div>
+        </div>
+        <div id="resultsInfo" class="results-info"></div>
+        <div id="catalogGrid" class="catalog-grid"></div>
+        <div id="emptyState" class="empty hidden">
+          <div class="empty-icon">⌕</div>
+          <h3>Ничего не найдено</h3>
+          <p>Попробуйте изменить запрос или сбросить фильтры.</p>
+          <button id="resetBtn" class="button secondary">Сбросить поиск</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="categories" class="section section-dark">
+      <div class="container">
+        <div class="eyebrow">НАВИГАЦИЯ</div>
+        <h2>Категории</h2>
+        <div id="categoryCards" class="category-grid"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container about-grid">
+        <div>
+          <div class="eyebrow">О ПРОЕКТЕ</div>
+          <h2>Единая база технических инструкций</h2>
+        </div>
+        <div>
+          <p>Проект создан для быстрого поиска руководств по пультам управления, автономным отопителям, кондиционерам и сопутствующему оборудованию.</p>
+          <p class="muted">Сайт работает как статический проект и подходит для бесплатного размещения на GitHub Pages.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 ПультИнструкции</span>
+      <span>База технической документации</span>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
